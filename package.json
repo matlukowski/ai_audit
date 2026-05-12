@@ -9,7 +9,8 @@
     "lint": "eslint",
     "worker": "tsx worker/audit-worker.ts",
     "build:worker": "tsc --noEmit",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
   },
   "dependencies": {
     "@react-pdf/renderer": "^4.5.1",
